@@ -1,16 +1,14 @@
-## Hi there 👋
+# 🔮 Völvasage  
 
-<!--
-**Volvasage/Volvasage** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> *"Wisdom as old as fire, sharp as obsidian."*  
 
-Here are some ideas to get you started:
+## 🌐 Live Site  
+Deployed on [Cloudflare Pages](https://volvasage.com).  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Project Stack  
+- Static WordPress (HTML/CSS/JS)  
+- SEO-optimized content templates  
+- Rune-based utilities (WIP)  
+
+## 📜 License  
+MIT © 2024 [Völvasage Wisdom Keepers](https://volvasage.com)  
